@@ -1,0 +1,28 @@
+{
+    "webserver_port": 8080,
+    "providers": [
+      {
+        "provider": "noip",
+        "username": "your_noip_user",
+        "password": "your_noip_password",
+        "domains": ["example1.ddns.net", "example2.ddns.net"]
+      },
+      {
+        "provider": "dynu",
+        "api_key": "API_KEY_DYNU",
+        "domains": ["exampledynu1.com", "exampledynu2.com"]
+      },
+      {
+        "provider": "dynu",
+        "username": "your_dynu_user",
+        "password": "your_dynu_password_md5",
+        "hash": "md5",
+        "domains": ["host1.dynu.net", "host2.dynu.net"]
+      },
+      {
+        "provider": "duckdns",
+        "token": "your_duckdns_token",
+        "domains": ["myduckdns1", "myduckdns2"]
+      }
+    ]
+  }
